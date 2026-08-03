@@ -77,8 +77,9 @@ A curated list of awesome Team Fortress 2 resources, tools and more.<br>
 - [Backpack.TF](https://backpack.tf/) - Crowd-sourced pricelist, keeping track of user’s backpack values and much more!
 - [Calculator.TF](https://calculator.tf/) - The fastest and easiest way to convert between TF2 currencies.
 - [Marketplace.TF](https://marketplace.tf/) - Securely buy TF2 items with cash. No trade holds or hidden fees.
-- [STN Trading](https://stntrading.eu/) - Buy and sell items “For the discerning gentleperson”.
 - [Scrap.TF](https://scrap.tf/) - Home to automated Steam trading, scrap/hat banking, raffles and more!
+- [SteamVaults](https://steamvaults.org/) - Buy or sell Mann Co. Supply Crate Keys using USDT.
+- [STN Trading](https://stntrading.eu/) - Buy and sell items “For the discerning gentleperson”.
 
 ## Useful Tools
 - [CastingEssentials](https://github.com/dalegaard/CastingEssentials/releases/latest) - A plugin that enhances the viewing experience of both casters and viewers.
